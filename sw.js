@@ -1,6 +1,6 @@
 /* Offline cache for the 10m Air Pistol Mixed Team Final Simulator.
    Change VERSION whenever you upload a new index.html so phones pick up the update. */
-const VERSION = "apmt-final-2026-11-29-v20";
+const VERSION = "apmt-final-v23";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-180.png", "./icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
